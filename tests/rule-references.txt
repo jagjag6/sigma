@@ -4011,3 +4011,14 @@ https://www.virustotal.com/gui/file/6f0f20da34396166df352bf301b3c59ef42b0bc67f52
 https://learn.microsoft.com/en-us/dotnet/framework/tools/installutil-exe-installer-tool
 https://research.nccgroup.com/2022/07/13/climbing-mount-everest-black-byte-bytes-back/
 https://web.archive.org/web/20230329153811/https://blog.menasec.net/2019/02/threat-huting-10-impacketsecretdump.html
+https://learn.microsoft.com/en-us/windows-server/administration/windows-commands/set_1
+https://github.com/CICADA8-Research/RemoteKrbRelay
+https://learn.microsoft.com/en-us/windows/security/application-security/application-control/app-control-for-business/deployment/deploy-appcontrol-policies-using-group-policy
+https://github.com/Ylianst/MeshAgent
+https://f5-sdk.readthedocs.io/en/latest/apidoc/f5.bigip.tm.util.html#module-f5.bigip.tm.util.bash
+https://www.fortiguard.com/psirt/FG-IR-22-398
+https://learn.microsoft.com/en-us/entra/identity/monitoring-health/reference-audit-activities#core-directory
+https://research.ifcr.dk/certipy-4-0-esc9-esc10-bloodhound-gui-new-authentication-and-request-methods-and-more-7237d88061f7
+https://learn.microsoft.com/en-us/entra/architecture/security-operations-user-accounts#short-lived-accounts
+https://learn.microsoft.com/en-us/entra/id-protection/concept-identity-protection-risks#password-spray
+https://learn.microsoft.com/en-us/entra/architecture/security-operations-user-accounts#monitoring-for-failed-unusual-sign-ins
